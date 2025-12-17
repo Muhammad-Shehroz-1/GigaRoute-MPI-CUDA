@@ -1,0 +1,14 @@
+# Visual Studio temporary files
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.log
+*.tlog
+*.pdb
+*.idb
+*.iobj
+*.ipdb
+*.exe
+router_data.csv
